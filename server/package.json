@@ -59,7 +59,7 @@
     "systeminformation": "^5.30.7",
     "tsc-alias": "^1.8.16",
     "ua-parser-js": "^2.0.9",
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "winston": "^3.18.3",
     "winston-daily-rotate-file": "^5.0.0",
     "xss": "^1.0.15",
